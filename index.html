@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Music App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h1>🎵 Music Library 🎵</h1>
+</nav>
+
+<div class="container">
+
+  <h2>Artists</h2>
+
+  <!-- FORM -->
+  <input id="name" placeholder="Name">
+  <input id="genre" placeholder="Genre">
+  <input id="listeners" placeholder="Listeners">
+
+  <button onclick="createArtist()">Add Artist</button>
+
+  <!-- TABLE -->
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Genre</th>
+        <th>Listeners</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="artistTable"></tbody>
+  </table>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

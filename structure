@@ -1,0 +1,21 @@
+structure outline 
+
+project/
+├── backend/
+│   ├── server.js
+│   ├── db.js
+│   ├── model.sql
+│   ├── routes/
+│   │   ├── artists.js
+│   │   ├── albums.js
+│   │   └── songs.js
+│   ├── controllers/
+│   │   ├── artistsController.js
+│   │   ├── albumsController.js
+│   │   └── songsController.js
+│   └── data/app.db
+│
+├── frontend/
+│   ├── index.html
+│   ├── style.css
+│   └── app.js
